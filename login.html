@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - EduLearn</title>
+
+  <link rel="stylesheet" href="assets/css/login.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">EduLearn</div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="categories.html">Courses</a></li>
+      <li><a href="courses.html">Categories</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <div class="search-container">
+    <input type="text" id="searchInput" placeholder="Search courses...">
+    <button id="searchBtn">Search</button>
+  </div>
+
+  <button class="login-btn">Log in</button>
+</header>
+
+<!-- LOGIN -->
+<section class="login">
+  <h1>Log in to your account</h1>
+
+  <!-- ❗ IMPORTANT: removed action -->
+  <form id="form">
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+
+    <a href="#" class="forgot">Forgot password?</a>
+
+    <button type="submit">Log in</button>
+  </form>
+
+  <p class="signup">
+    Don’t have an account?
+    <a href="#" id="signupLink">Sign up</a>
+  </p>
+</section>
+
+<!-- SIGNUP -->
+<section class="signup-form" id="signupForm" style="display:none;">
+  <h2>Create your account</h2>
+
+  <form id="signup">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+
+    <button type="submit">Sign up</button>
+  </form>
+</section>
+
+<footer>
+  <p>©2023 EduLearn</p>
+</footer>
+
+<script src="assets/js/login.js"></script>
+
+</body>
+</html>

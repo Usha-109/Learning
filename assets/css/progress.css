@@ -1,0 +1,150 @@
+body {
+  margin: 0;
+  font-family: 'Lexend', sans-serif;
+  background: #f9f9f9;
+  color: #1A2633;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #396087, #0E1721, #1A2633, #82A0BE);
+  color: white;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+}
+
+.search-container {
+  display: flex;
+  gap: 10px;
+}
+
+.search-container input {
+  padding: 5px;
+  border-radius: 4px;
+  border: none;
+}
+
+.login-btn {
+  background: #82A0BE;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.progress {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #396087;
+  color: white;
+  border-radius: 8px;
+}
+
+.progress h1 {
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  background: #1A2633;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.progress-fill {
+  background: #82A0BE;
+  height: 16px;
+  width: 0;
+}
+
+.lesson-list, .quiz-scores {
+  margin: 20px 0;
+}
+
+.lesson-list li, .quiz-scores li {
+  margin: 8px 0;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.pagination button {
+  background: #1A2633;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.action-buttons {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.action-buttons button {
+  margin: 10px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#certificateBtn {
+  background: #82A0BE;
+  color: white;
+}
+
+#dashboardBtn {
+  background: #1A2633;
+  color: white;
+}
+
+footer {
+  background: #1A2633;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+footer .footer-links {
+  margin-bottom: 10px;
+}
+
+footer a {
+  color: #82A0BE;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.social-icons a {
+  color: #82A0BE;
+  margin: 0 8px;
+  font-size: 1.2rem;
+}

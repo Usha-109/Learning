@@ -1,0 +1,215 @@
+body {
+  margin: 0;
+  font-family: 'Lexend', sans-serif;
+  background: #f9f9f9;
+  color: #1A2633;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #396087, #0E1721,#1A2633, #82A0BE);
+  color: white;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+}
+
+.search-container {
+  display: flex;
+  gap: 10px;
+}
+
+.search-container input {
+  padding: 5px;
+  border-radius: 4px;
+  border: none;
+}
+
+.login-btn {
+  background: #82A0BE;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.banner {
+  background: 
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1501504905252-473c47e087f8') no-repeat center center;
+  background-size: cover;
+  height: 400px;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.banner-text h1 {
+  font-size: 2.5rem;
+}
+
+.banner-text p {
+  font-size: 1.2rem;
+}
+
+.banner-text button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: #396087;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.cta button {
+  background-color: #e53935; /* red */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.cta button:hover {
+  background-color: #c62828; /* darker red */
+}
+
+#searchBtn {
+  background-color: #e91e63;  /* rose */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Hover effect */
+#searchBtn:hover {
+  background-color: #ff69b4;  /* pink */
+}
+
+#searchBtn {
+  transition: 0.3s ease;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 250px;
+}
+
+
+footer {
+  background: #1A2633;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+footer .footer-links {
+  margin-bottom: 10px;
+}
+
+footer a {
+  color: #82A0BE;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* Remove underline and prevent red color on click */
+a {
+  text-decoration: none;       /* removes underline */
+  color: inherit;              /* keeps the parent color */
+}
+
+a:visited {
+  color: inherit;              /* prevents purple/red visited color */
+}
+
+a:hover {
+  color: #82A0BE;              /* optional: set hover color */
+  text-decoration: none;       /* keep underline off on hover */
+}
+
+a:active {
+  color: inherit;              /* prevents red on click */
+}
+
+
+.review-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.profile-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.review-text {
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.review-actions {
+  display: flex;
+  gap: 20px;
+  font-weight: 600;
+  color: #396087;
+}
+
+.review-actions span {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.review-actions span:hover {
+  transform: scale(1.1);
+}
